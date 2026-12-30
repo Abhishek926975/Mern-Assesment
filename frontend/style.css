@@ -1,0 +1,109 @@
+﻿/* Basic page layout */
+body {
+  margin: 0;
+  padding: 30px 16px;
+  background: #f3f5f9;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+h1, h2 {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 8px;
+}
+
+.intro {
+  margin-top: 0;
+  color: #555;
+}
+
+.summary, .students {
+  margin-top: 20px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.summary h2, .students h2 {
+  margin-bottom: 14px;
+  font-size: 18px;
+}
+
+#totalCount {
+  margin: 0;
+  color: #315fc4;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+button {
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 5px;
+  background: #315fc4;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #244b9e;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+#message {
+  min-height: 20px;
+  color: #555;
+}
+
+.error {
+  color: #b42318 !important;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 11px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background: #f3f5f9;
+}
+
+@media (max-width: 500px) {
+  body {
+    padding: 20px 10px;
+  }
+
+  .summary, .students {
+    padding: 14px;
+  }
+}
